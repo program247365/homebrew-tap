@@ -1,6 +1,6 @@
 cask "deskling" do
-  version "0.14.0"
-  sha256 "3c6ca54ac976df39234763e065f622892df76f4dfb9330a2e0aa5cc5c8f409f9"
+  version "0.14.1"
+  sha256 "f25e5f41ca0865d040fc9b83a1b5fc55dc770f08afba47495032e044c4c79454"
 
   url "https://github.com/program247365/deskling/releases/download/v#{version}/Deskling-#{version}.dmg"
   name "Deskling"
