@@ -2,27 +2,27 @@
 class Stoa < Formula
   desc "Stoa in the terminal: feeds, Read Later, tags and documents"
   homepage "https://stoa.sh"
-  version "0.2.0"
+  version "0.3.1"
 
   on_macos do
     on_arm do
-      url "https://github.com/program247365/homebrew-tap/releases/download/stoa-v0.2.0/stoa-0.2.0-darwin-arm64.tar.gz"
-      sha256 "ff575535609dbd188b7de7c921d22b4d40d49f5e572979c424403a360cd8ce2b"
+      url "https://github.com/program247365/homebrew-tap/releases/download/stoa-v0.3.1/stoa-0.3.1-darwin-arm64.tar.gz"
+      sha256 "abc64023efb77b09da4da5d2032e0cad37637bef790168d9242e20e7ea8ac0c1"
     end
     on_intel do
-      url "https://github.com/program247365/homebrew-tap/releases/download/stoa-v0.2.0/stoa-0.2.0-darwin-x64.tar.gz"
-      sha256 "6d07173c53ca4ae993a517a1e270f21a5e4d86164fdfbfe09552bff9978a7e3e"
+      url "https://github.com/program247365/homebrew-tap/releases/download/stoa-v0.3.1/stoa-0.3.1-darwin-x64.tar.gz"
+      sha256 "b803f578af57bd7daac57a816f6a09d4e42c543949460d734f7fdbe6c8cf1a0c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/program247365/homebrew-tap/releases/download/stoa-v0.2.0/stoa-0.2.0-linux-arm64.tar.gz"
-      sha256 "8f05b541388d0924e19363d52df91bfda46e57586fa307a50110a81249ef7413"
+      url "https://github.com/program247365/homebrew-tap/releases/download/stoa-v0.3.1/stoa-0.3.1-linux-arm64.tar.gz"
+      sha256 "f4faee954944b65aeae9073d8985c582d5a6caefc444a8721afafa1391d66073"
     end
     on_intel do
-      url "https://github.com/program247365/homebrew-tap/releases/download/stoa-v0.2.0/stoa-0.2.0-linux-x64.tar.gz"
-      sha256 "33b991593b3ab011e4b936de0e5257415f7da7281da30b2a2fa1696e407dd311"
+      url "https://github.com/program247365/homebrew-tap/releases/download/stoa-v0.3.1/stoa-0.3.1-linux-x64.tar.gz"
+      sha256 "75feeecfaab91d1a8a2f0908f0f5f8c8d2ca83b4468f1928d67268d6d5c0359f"
     end
   end
 
