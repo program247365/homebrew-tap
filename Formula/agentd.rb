@@ -1,8 +1,8 @@
 class Agentd < Formula
   desc "Archive, redact, sync and browse your coding-agent sessions"
   homepage "https://github.com/program247365/agentd"
-  url "https://github.com/program247365/agentd/archive/refs/tags/v0.3.4.tar.gz"
-  sha256 "88f1fdadca552d627a6b82bbd4c5341ab362e74bad960f4e9498c5f48ed0cbaf"
+  url "https://github.com/program247365/agentd/archive/refs/tags/v0.3.5.tar.gz"
+  sha256 "82e89d98497d32560a4af069056bde7295cc50105e59570e8616ab5655707dbe"
   license "MIT"
   head "https://github.com/program247365/agentd.git", branch: "main"
 
