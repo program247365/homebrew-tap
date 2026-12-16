@@ -1,13 +1,13 @@
 class Looper < Formula
   desc "CLI tool that plays a song on loop with a ratatui TUI and FFT visualizer"
   homepage "https://github.com/program247365/looper"
-  version "0.18.0"
+  version "0.19.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/program247365/looper/releases/download/v0.18.0/looper-aarch64-apple-darwin.tar.gz"
-      sha256 "7efe049f1cb169e9dd17f3e94fe6e9871c33135cab16d00ba00fc06b230ff4e1"
+      url "https://github.com/program247365/looper/releases/download/v0.19.0/looper-aarch64-apple-darwin.tar.gz"
+      sha256 "5282f7966b01523608dd6eaa1e8c13759de76e1228bf8ee2ba899ad8ce524763"
     end
   end
 
